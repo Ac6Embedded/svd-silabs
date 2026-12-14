@@ -12655,7 +12655,7 @@
             </field>
             <field>
               <name>LOCKFAILLOW</name>
-              <description>LOCKFAILLOW Interrupe Enable</description>
+              <description>LOCKFAILLOW Interrupt Enable</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -12916,7 +12916,7 @@
             </field>
             <field>
               <name>LOCKFAILLOW</name>
-              <description>LOCKFAILLOW Interrupe Enable</description>
+              <description>LOCKFAILLOW Interrupt Enable</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -15624,7 +15624,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thriteen more frames. </description>
+                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thirteen more frames. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -15802,7 +15802,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>RXFL status flag and IF are set when the RX FIFO has at least thriteen frames in it. </description>
+                  <description>RXFL status flag and IF are set when the RX FIFO has at least thirteen frames in it. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -16310,7 +16310,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -17619,7 +17619,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thriteen more frames. </description>
+                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thirteen more frames. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -17797,7 +17797,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>RXFL status flag and IF are set when the RX FIFO has at least thriteen frames in it. </description>
+                  <description>RXFL status flag and IF are set when the RX FIFO has at least thirteen frames in it. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -18305,7 +18305,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -19608,7 +19608,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thriteen more frames. </description>
+                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thirteen more frames. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -19786,7 +19786,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>RXFL status flag and IF are set when the RX FIFO has at least thriteen frames in it. </description>
+                  <description>RXFL status flag and IF are set when the RX FIFO has at least thirteen frames in it. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -20277,7 +20277,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -21566,7 +21566,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thriteen more frames. </description>
+                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thirteen more frames. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -21744,7 +21744,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>RXFL status flag and IF are set when the RX FIFO has at least thriteen frames in it. </description>
+                  <description>RXFL status flag and IF are set when the RX FIFO has at least thirteen frames in it. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -22235,7 +22235,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -23508,7 +23508,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thriteen more frames. </description>
+                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thirteen more frames. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -23686,7 +23686,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>RXFL status flag and IF are set when the RX FIFO has at least thriteen frames in it. </description>
+                  <description>RXFL status flag and IF are set when the RX FIFO has at least thirteen frames in it. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -24177,7 +24177,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -25450,7 +25450,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thriteen more frames. </description>
+                  <description>TXFL status flag and IF are set when the TX FIFO has space for at least thirteen more frames. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -25628,7 +25628,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>THIRTEENFRAMES</name>
-                  <description>RXFL status flag and IF are set when the RX FIFO has at least thriteen frames in it. </description>
+                  <description>RXFL status flag and IF are set when the RX FIFO has at least thirteen frames in it. </description>
                   <value>12</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -26119,7 +26119,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -51196,22 +51196,22 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONE</name>
-                  <description>Do not apply core degeneration resistence</description>
+                  <description>Do not apply core degeneration resistance</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>DGEN33</name>
-                  <description>Apply 33 ohm core degeneration resistence</description>
+                  <description>Apply 33 ohm core degeneration resistance</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>DGEN50</name>
-                  <description>Apply 50 ohm core degeneration resistence</description>
+                  <description>Apply 50 ohm core degeneration resistance</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>DGEN100</name>
-                  <description>Apply 100 ohm core degeneration resistence</description>
+                  <description>Apply 100 ohm core degeneration resistance</description>
                   <value>3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -51867,7 +51867,7 @@
           <fields>
             <field>
               <name>COREBIASOPT</name>
-              <description>Core Bias Optimizaton</description>
+              <description>Core Bias Optimization</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
@@ -52025,7 +52025,7 @@
             </field>
             <field>
               <name>PRSERR</name>
-              <description>PRS Requset Error Interrupt</description>
+              <description>PRS Request Error Interrupt</description>
               <bitOffset>20</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -52119,7 +52119,7 @@
             </field>
             <field>
               <name>PRSERR</name>
-              <description>PRS Requset Error Interrupt</description>
+              <description>PRS Request Error Interrupt</description>
               <bitOffset>20</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -52509,22 +52509,22 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>NONE</name>
-                  <description>Do not apply core degeneration resistence</description>
+                  <description>Do not apply core degeneration resistance</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>DGEN33</name>
-                  <description>Apply 33 ohm core degeneration resistence</description>
+                  <description>Apply 33 ohm core degeneration resistance</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>DGEN50</name>
-                  <description>Apply 50 ohm core degeneration resistence</description>
+                  <description>Apply 50 ohm core degeneration resistance</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>DGEN100</name>
-                  <description>Apply 100 ohm core degeneration resistence</description>
+                  <description>Apply 100 ohm core degeneration resistance</description>
                   <value>3</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -53180,7 +53180,7 @@
           <fields>
             <field>
               <name>COREBIASOPT</name>
-              <description>Core Bias Optimizaton</description>
+              <description>Core Bias Optimization</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
@@ -53338,7 +53338,7 @@
             </field>
             <field>
               <name>PRSERR</name>
-              <description>PRS Requset Error Interrupt</description>
+              <description>PRS Request Error Interrupt</description>
               <bitOffset>20</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -53432,7 +53432,7 @@
             </field>
             <field>
               <name>PRSERR</name>
-              <description>PRS Requset Error Interrupt</description>
+              <description>PRS Request Error Interrupt</description>
               <bitOffset>20</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -53600,28 +53600,28 @@
           <fields>
             <field>
               <name>MBOXIF0</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
               <name>MBOXIF1</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
               <name>MBOXIF2</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>2</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
               <name>MBOXIF3</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>3</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -53761,28 +53761,28 @@
           <fields>
             <field>
               <name>MBOXIF0</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
               <name>MBOXIF1</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
               <name>MBOXIF2</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>2</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
               <name>MBOXIF3</name>
-              <description>Mailbox Interupt Flag</description>
+              <description>Mailbox Interrupt Flag</description>
               <bitOffset>3</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -80159,7 +80159,7 @@
           <fields>
             <field>
               <name>AUXPRESC</name>
-              <description>Prescaling factor for high frequency tim</description>
+              <description>Prescaling factor for high frequency timer</description>
               <bitOffset>0</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -80686,7 +80686,7 @@
           <fields>
             <field>
               <name>COUNT</name>
-              <description>Result Fifo Count</description>
+              <description>Result FIFO Count</description>
               <bitOffset>0</bitOffset>
               <bitWidth>5</bitWidth>
               <access>read-only</access>
@@ -81808,7 +81808,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -82108,7 +82108,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -82408,7 +82408,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -82708,7 +82708,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -83008,7 +83008,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -83308,7 +83308,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -83608,7 +83608,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -83908,7 +83908,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -84208,7 +84208,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -84508,7 +84508,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -84808,7 +84808,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -85108,7 +85108,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -85408,7 +85408,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -85708,7 +85708,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -86008,7 +86008,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -86308,7 +86308,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -93902,7 +93902,7 @@
           <fields>
             <field>
               <name>AUXPRESC</name>
-              <description>Prescaling factor for high frequency tim</description>
+              <description>Prescaling factor for high frequency timer</description>
               <bitOffset>0</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -94429,7 +94429,7 @@
           <fields>
             <field>
               <name>COUNT</name>
-              <description>Result Fifo Count</description>
+              <description>Result FIFO Count</description>
               <bitOffset>0</bitOffset>
               <bitWidth>5</bitWidth>
               <access>read-only</access>
@@ -95551,7 +95551,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -95851,7 +95851,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -96151,7 +96151,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -96451,7 +96451,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -96751,7 +96751,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -97051,7 +97051,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -97351,7 +97351,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -97651,7 +97651,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -97951,7 +97951,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -98251,7 +98251,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -98551,7 +98551,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -98851,7 +98851,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -99151,7 +99151,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -99451,7 +99451,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -99751,7 +99751,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -100051,7 +100051,7 @@
             </field>
             <field>
               <name>STRSAMPLE</name>
-              <description>Enable storing of sensor sample in resul</description>
+              <description>Enable storing of sensor sample in result</description>
               <bitOffset>4</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
@@ -108030,7 +108030,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>UNLOCK</name>
-                  <description>Write to unock LETIMER lockable registers</description>
+                  <description>Write to unlock LETIMER lockable registers</description>
                   <value>52476</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -108818,7 +108818,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>UNLOCK</name>
-                  <description>Write to unock LETIMER lockable registers</description>
+                  <description>Write to unlock LETIMER lockable registers</description>
                   <value>52476</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -109190,7 +109190,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>UNLOCK</name>
-                  <description>Unlock Configuaration Registers</description>
+                  <description>Unlock Configuration Registers</description>
                   <value>9731</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -109392,7 +109392,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>UNLOCK</name>
-                  <description>Unlock Configuaration Registers</description>
+                  <description>Unlock Configuration Registers</description>
                   <value>9731</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -110425,7 +110425,7 @@
             </field>
             <field>
               <name>PWRUPCKBDFAILCOUNT</name>
-              <description>Flash power up checkerboard pattern chec</description>
+              <description>Flash power up checkerboard pattern check</description>
               <bitOffset>28</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-only</access>
@@ -111042,7 +111042,7 @@
             </field>
             <field>
               <name>PWRUPCKBDFAILCOUNT</name>
-              <description>Flash power up checkerboard pattern chec</description>
+              <description>Flash power up checkerboard pattern check</description>
               <bitOffset>28</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-only</access>
@@ -111999,7 +111999,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>UNLOCK</name>
-                  <description>Write to unock PCNT lockable registers</description>
+                  <description>Write to unlock PCNT lockable registers</description>
                   <value>42976</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -112666,7 +112666,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>UNLOCK</name>
-                  <description>Write to unock PCNT lockable registers</description>
+                  <description>Write to unlock PCNT lockable registers</description>
                   <value>42976</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -126510,7 +126510,7 @@
           <fields>
             <field>
               <name>ADDRFAULTEN</name>
-              <description>Invalid Address Bus Fault Response Enabl</description>
+              <description>Invalid Address Bus Fault Response Enable</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -126524,7 +126524,7 @@
             </field>
             <field>
               <name>RAMECCERRFAULTEN</name>
-              <description>Two bit ECC error bus fault response ena</description>
+              <description>Two Bit ECC Error Bus Fault Response Enable</description>
               <bitOffset>5</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -127552,7 +127552,7 @@
           <fields>
             <field>
               <name>ADDRFAULTEN</name>
-              <description>Invalid Address Bus Fault Response Enabl</description>
+              <description>Invalid Address Bus Fault Response Enable</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -127566,7 +127566,7 @@
             </field>
             <field>
               <name>RAMECCERRFAULTEN</name>
-              <description>Two bit ECC error bus fault response ena</description>
+              <description>Two Bit ECC Error Bus Fault Response Enable</description>
               <bitOffset>5</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -130231,7 +130231,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -130581,7 +130581,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -130931,7 +130931,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132539,7 +132539,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -132889,7 +132889,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -133239,7 +133239,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -134847,7 +134847,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -135197,7 +135197,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -135547,7 +135547,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -137155,7 +137155,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -137505,7 +137505,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -137855,7 +137855,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -139463,7 +139463,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -139813,7 +139813,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -140163,7 +140163,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -141771,7 +141771,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142121,7 +142121,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -142471,7 +142471,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -144079,7 +144079,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -144429,7 +144429,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -144779,7 +144779,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -146387,7 +146387,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -146737,7 +146737,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -147087,7 +147087,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -148695,7 +148695,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -149045,7 +149045,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -149395,7 +149395,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -151003,7 +151003,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -151353,7 +151353,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -151703,7 +151703,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>PRSSYNC</name>
-                  <description>Synchornous PRS selected</description>
+                  <description>Synchronous PRS selected</description>
                   <value>1</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154258,7 +154258,7 @@
             </field>
             <field>
               <name>MONO</name>
-              <description>Stero or Mono</description>
+              <description>Stereo or Mono</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -154462,7 +154462,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154608,7 +154608,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>DISABLE</name>
-                  <description>Ingore CTS</description>
+                  <description>Ignore CTS</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154692,7 +154692,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 0 and timer are started at RX going going Active (default: low)</description>
+                  <description>Comparator 0 and timer are started at RX going Active (default: low)</description>
                   <value>3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154721,7 +154721,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 0 is disabled on RX going going Active (default: low)</description>
+                  <description>Comparator 0 is disabled on RX going Active (default: low)</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154791,7 +154791,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 1 and timer are started at RX going going Active (default: low)</description>
+                  <description>Comparator 1 and timer are started at RX going Active (default: low)</description>
                   <value>3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154820,7 +154820,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 1 is disabled on RX going going Active (default: low)</description>
+                  <description>Comparator 1 is disabled on RX going Active (default: low)</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154890,7 +154890,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 2 and timer are started at RX going going Active (default: low)</description>
+                  <description>Comparator 2 and timer are started at RX going Active (default: low)</description>
                   <value>3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -154919,7 +154919,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 2 is disabled on RX going going Active (default: low)</description>
+                  <description>Comparator 2 is disabled on RX going Active (default: low)</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -156621,7 +156621,7 @@
             </field>
             <field>
               <name>MONO</name>
-              <description>Stero or Mono</description>
+              <description>Stereo or Mono</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -156825,7 +156825,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>ZERO</name>
-                  <description>There is no space between charcters</description>
+                  <description>There is no space between characters</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -156971,7 +156971,7 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>DISABLE</name>
-                  <description>Ingore CTS</description>
+                  <description>Ignore CTS</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -157055,7 +157055,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 0 and timer are started at RX going going Active (default: low)</description>
+                  <description>Comparator 0 and timer are started at RX going Active (default: low)</description>
                   <value>3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -157084,7 +157084,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 0 is disabled on RX going going Active (default: low)</description>
+                  <description>Comparator 0 is disabled on RX going Active (default: low)</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -157154,7 +157154,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 1 and timer are started at RX going going Active (default: low)</description>
+                  <description>Comparator 1 and timer are started at RX going Active (default: low)</description>
                   <value>3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -157183,7 +157183,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 1 is disabled on RX going going Active (default: low)</description>
+                  <description>Comparator 1 is disabled on RX going Active (default: low)</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -157253,7 +157253,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 2 and timer are started at RX going going Active (default: low)</description>
+                  <description>Comparator 2 and timer are started at RX going Active (default: low)</description>
                   <value>3</value>
                 </enumeratedValue>
                 <enumeratedValue>
@@ -157282,7 +157282,7 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>RXACT</name>
-                  <description>Comparator 2 is disabled on RX going going Active (default: low)</description>
+                  <description>Comparator 2 is disabled on RX going Active (default: low)</description>
                   <value>2</value>
                 </enumeratedValue>
                 <enumeratedValue>

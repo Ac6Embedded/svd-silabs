@@ -1,6 +1,6 @@
 {
  "vendor": "Silicon Labs",
- "generated": "2026-07-19",
+ "generated": "2026-12-14",
  "dedupe": {
   "level": "die+opn",
   "rule": "one SVD per escalated key (die key with trailing OPN digits stripped); other parts listed in also_covers"
@@ -34,8 +34,8 @@
   },
   {
    "name": "GeckoPlatform_BGM21_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM21_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM21_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "BGM21/BGM210LA22JIF.svd",
@@ -50,8 +50,8 @@
   },
   {
    "name": "GeckoPlatform_BGM22_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM22_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM22_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "BGM22/BGM220PC22HNA.svd",
@@ -64,8 +64,8 @@
   },
   {
    "name": "GeckoPlatform_BGM24_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM24_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM24_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "BGM24/BGM240PA22VNA.svd",
@@ -82,8 +82,8 @@
   },
   {
    "name": "GeckoPlatform_BGM26_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM26_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM26_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "BGM26/BGM260PB22VNA.svd",
@@ -92,8 +92,8 @@
   },
   {
    "name": "GeckoPlatform_BGM27_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM27_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_BGM27_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "BGM27/BGM270SC22SNA.svd"
@@ -191,8 +191,8 @@
   },
   {
    "name": "GeckoPlatform_EFM32PG22_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG22_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG22_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFM32PG22/EFM32PG22C200F64IM40.svd"
@@ -200,8 +200,8 @@
   },
   {
    "name": "GeckoPlatform_EFM32PG23_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG23_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG23_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFM32PG23/EFM32PG23B310F64IM48.svd"
@@ -209,8 +209,8 @@
   },
   {
    "name": "GeckoPlatform_EFM32PG26_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG26_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG26_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFM32PG26/EFM32PG26B501F3200IM68.svd"
@@ -218,8 +218,8 @@
   },
   {
    "name": "GeckoPlatform_EFM32PG28_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG28_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG28_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFM32PG28/EFM32PG28B310F1024IM68.svd"
@@ -308,8 +308,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32BG21_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG21_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG21_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32BG21/EFR32BG21A020F768IM32.svd",
@@ -318,8 +318,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32BG22_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG22_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG22_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32BG22/EFR32BG22C224F512IM40.svd",
@@ -329,8 +329,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32BG24_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG24_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG24_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32BG24/EFR32BG24A620F1536IM40.svd",
@@ -340,8 +340,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32BG26_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG26_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG26_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32BG26/EFR32BG26B511F3200IM68.svd"
@@ -349,8 +349,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32BG27_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG27_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG27_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32BG27/EFR32BG27C320F768IJ39.svd"
@@ -358,8 +358,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32BG29_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG29_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32BG29_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32BG29/EFR32BG29B230F1024CM40.svd"
@@ -421,17 +421,18 @@
   },
   {
    "name": "GeckoPlatform_EFR32FG22_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG22_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG22_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
-    "EFR32FG22/EFR32FG22C121F512GM40.svd"
+    "EFR32FG22/EFR32FG22C121F512GM40.svd",
+    "EFR32FG22/EFR32FG22E121F512IM40.svd"
    ]
   },
   {
    "name": "GeckoPlatform_EFR32FG23_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG23_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG23_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32FG23/EFR32FG23A021F512GM40.svd",
@@ -441,8 +442,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32FG25_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG25_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG25_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32FG25/EFR32FG25A221F1920IM56.svd",
@@ -451,8 +452,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32FG28_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG28_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG28_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32FG28/EFR32FG28A122F1024GM68.svd",
@@ -461,8 +462,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32FG2D_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG2D_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32FG2D_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32FG2D/EFR32FG2DA020F256IM48.svd",
@@ -525,8 +526,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32MG21_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG21_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG21_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32MG21/EFR32MG21A020F768IM32.svd",
@@ -536,8 +537,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32MG22_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG22_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG22_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32MG22/EFR32MG22A224F512IM40.svd",
@@ -547,8 +548,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32MG24_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG24_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG24_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32MG24/EFR32MG24A620F1536IM40.svd",
@@ -557,8 +558,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32MG26_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG26_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG26_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32MG26/EFR32MG26B611F2048IM48.svd"
@@ -566,8 +567,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32MG27_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG27_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG27_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32MG27/EFR32MG27C230F768IM40.svd"
@@ -575,8 +576,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32MG29_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG29_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MG29_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32MG29/EFR32MG29B230F1024CM40.svd"
@@ -584,8 +585,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32MR21_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MR21_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32MR21_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32MR21/EFR32MR21A020F512IM32.svd"
@@ -593,8 +594,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32SG23_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32SG23_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32SG23_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32SG23/EFR32SG23B020F512IM48.svd"
@@ -602,8 +603,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32SG28_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32SG28_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32SG28_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32SG28/EFR32SG28B322F1024IM68.svd"
@@ -647,8 +648,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32ZG23_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32ZG23_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32ZG23_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32ZG23/EFR32ZG23A020F512GM48.svd",
@@ -657,8 +658,8 @@
   },
   {
    "name": "GeckoPlatform_EFR32ZG28_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32ZG28_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFR32ZG28_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "EFR32ZG28/EFR32ZG28A122F1024GM68.svd",
@@ -694,8 +695,8 @@
   },
   {
    "name": "GeckoPlatform_FGM23_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_FGM23_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_FGM23_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "FGM23/FGM230SA27HGN.svd",
@@ -733,8 +734,8 @@
   },
   {
    "name": "GeckoPlatform_MGM21_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM21_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM21_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "MGM21/MGM210L022JIF.svd",
@@ -752,8 +753,8 @@
   },
   {
    "name": "GeckoPlatform_MGM22_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM22_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM22_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "MGM22/MGM220PC22HNA.svd"
@@ -761,8 +762,8 @@
   },
   {
    "name": "GeckoPlatform_MGM24_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM24_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM24_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "MGM24/MGM240L022RNF.svd",
@@ -784,8 +785,8 @@
   },
   {
    "name": "GeckoPlatform_MGM26_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM26_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM26_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "MGM26/MGM260PB22VNA.svd",
@@ -798,8 +799,8 @@
   },
   {
    "name": "GeckoPlatform_MGM27_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM27_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_MGM27_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "MGM27/MGM270SC22SNA.svd",
@@ -808,25 +809,27 @@
   },
   {
    "name": "GeckoPlatform_SIBG301_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_SIBG301_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_SIBG301_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "SIBG301/SIBG301M104LGH.svd",
     "SIBG301/SIBG301M104LGL.svd",
     "SIBG301/SIBG301M104LIH.svd",
     "SIBG301/SIBG301M104LIL.svd",
+    "SIBG301/SIBG301M104XIL.svd",
     "SIBG301/SIBG301M114KGH.svd",
     "SIBG301/SIBG301M114KIH.svd"
    ]
   },
   {
    "name": "GeckoPlatform_SIMG301_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_SIMG301_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_SIMG301_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "SIMG301/SIMG301M103LIH.svd",
+    "SIMG301/SIMG301M103WIH.svd",
     "SIMG301/SIMG301M104LGH.svd",
     "SIMG301/SIMG301M104LGL.svd",
     "SIMG301/SIMG301M104LIH.svd",
@@ -862,8 +865,8 @@
   },
   {
    "name": "GeckoPlatform_ZGM23_DFP",
-   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_ZGM23_DFP.2025.12.1.pack",
-   "version": "2025.12.1",
+   "url": "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_ZGM23_DFP.2026.6.2.pack",
+   "version": "2026.6.2",
    "license": "MSLA (pack license); no license text inside SVD files",
    "files": [
     "ZGM23/ZGM230SA27HGN.svd",
@@ -2226,6 +2229,16 @@
    ]
   },
   {
+   "path": "EFR32FG22/EFR32FG22E121F512IM40.svd",
+   "device": "EFR32FG22E121F512IM40",
+   "family": "EFR32FG22",
+   "source": "GeckoPlatform_EFR32FG22_DFP",
+   "provenance": "pristine",
+   "also_covers": [
+    "EFR32FG22E121F512IM32"
+   ]
+  },
+  {
    "path": "EFR32FG23/EFR32FG23A021F512GM40.svd",
    "device": "EFR32FG23A021F512GM40",
    "family": "EFR32FG23",
@@ -3264,6 +3277,13 @@
    "provenance": "pristine"
   },
   {
+   "path": "SIBG301/SIBG301M104XIL.svd",
+   "device": "SIBG301M104XIL",
+   "family": "SIBG301",
+   "source": "GeckoPlatform_SIBG301_DFP",
+   "provenance": "pristine"
+  },
+  {
    "path": "SIBG301/SIBG301M114KGH.svd",
    "device": "SIBG301M114KGH",
    "family": "SIBG301",
@@ -3280,6 +3300,13 @@
   {
    "path": "SIMG301/SIMG301M103LIH.svd",
    "device": "SIMG301M103LIH",
+   "family": "SIMG301",
+   "source": "GeckoPlatform_SIMG301_DFP",
+   "provenance": "pristine"
+  },
+  {
+   "path": "SIMG301/SIMG301M103WIH.svd",
+   "device": "SIMG301M103WIH",
    "family": "SIMG301",
    "source": "GeckoPlatform_SIMG301_DFP",
    "provenance": "pristine"
@@ -3455,7 +3482,7 @@
   }
  ],
  "stats": {
-  "total_files": 189,
-  "total_bytes": 958757653
+  "total_files": 192,
+  "total_bytes": 975189163
  }
 }

@@ -14624,12 +14624,12 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFRCODPLLRT</name>
-                  <description>HFRCODPLL (retimed) is clocking EM01GRPACLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFRCODPLL (retimed) is clocking EM01GRPACLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>5</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFXORT</name>
-                  <description>HFXO (retimed) is clocking EM01GRPACLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFXO (retimed) is clocking EM01GRPACLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>6</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -14673,12 +14673,12 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFRCODPLLRT</name>
-                  <description>HFRCODPLL (retimed) is clocking EM01GRPCCLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFRCODPLL (retimed) is clocking EM01GRPCCLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>5</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFXORT</name>
-                  <description>HFXO (retimed) is clocking EM01GRPCCLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFXO (retimed) is clocking EM01GRPCCLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>6</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -16441,12 +16441,12 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFRCODPLLRT</name>
-                  <description>HFRCODPLL (retimed) is clocking EM01GRPACLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFRCODPLL (retimed) is clocking EM01GRPACLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>5</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFXORT</name>
-                  <description>HFXO (retimed) is clocking EM01GRPACLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFXO (retimed) is clocking EM01GRPACLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>6</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -16490,12 +16490,12 @@
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFRCODPLLRT</name>
-                  <description>HFRCODPLL (retimed) is clocking EM01GRPCCLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFRCODPLL (retimed) is clocking EM01GRPCCLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>5</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>HFXORT</name>
-                  <description>HFXO (retimed) is clocking EM01GRPCCLK.  Check with datasheet for frequency limitation when using retiming with voltage scaling.</description>
+                  <description>HFXO (retimed) is clocking EM01GRPCCLK.  Check with data sheet for frequency limitation when using retiming with voltage scaling.</description>
                   <value>6</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -21790,12 +21790,12 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>DISABLE</name>
-                  <description>Disables channel 0 Tamper detect filtering feature</description>
+                  <description>Disables channel 0 driving pad</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ENABLE</name>
-                  <description>Enables channel 0 Tamper detect filtering feature</description>
+                  <description>Enables channel 0 driving pad</description>
                   <value>1</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -21847,12 +21847,12 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>DISABLE</name>
-                  <description>Disables channel 0 Tamper detect filtering feature</description>
+                  <description>Disables channel 1 driving pad</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ENABLE</name>
-                  <description>Enables channel 0 Tamper detect filtering feature</description>
+                  <description>Enables channel 1 driving pad</description>
                   <value>1</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -22933,12 +22933,12 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>DISABLE</name>
-                  <description>Disables channel 0 Tamper detect filtering feature</description>
+                  <description>Disables channel 0 driving pad</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ENABLE</name>
-                  <description>Enables channel 0 Tamper detect filtering feature</description>
+                  <description>Enables channel 0 driving pad</description>
                   <value>1</value>
                 </enumeratedValue>
               </enumeratedValues>
@@ -22990,12 +22990,12 @@
               <enumeratedValues>
                 <enumeratedValue>
                   <name>DISABLE</name>
-                  <description>Disables channel 0 Tamper detect filtering feature</description>
+                  <description>Disables channel 1 driving pad</description>
                   <value>0</value>
                 </enumeratedValue>
                 <enumeratedValue>
                   <name>ENABLE</name>
-                  <description>Enables channel 0 Tamper detect filtering feature</description>
+                  <description>Enables channel 1 driving pad</description>
                   <value>1</value>
                 </enumeratedValue>
               </enumeratedValues>
